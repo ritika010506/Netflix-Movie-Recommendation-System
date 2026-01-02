@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+.env
+
+# Data files (do NOT upload datasets)
+data/*.csv
+
+# Editor settings
+.vscode/
+
+# Large ML artifacts
+artifacts/*.pkl
+artifacts/*.joblib
